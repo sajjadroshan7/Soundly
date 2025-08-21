@@ -1,0 +1,21 @@
+# Audio recording and processing
+sounddevice>=0.8.0
+scipy>=1.10.0
+torchaudio>=2.1.0
+torch>=2.1.0
+
+# Whisper (OpenAI)
+whisper>=20230314
+
+# SpeechBrain for speaker recognition
+speechbrain>=0.5.14
+
+# Optional: for API calls / LLM interaction
+transformers>=4.40.0
+requests>=2.31.0
+
+# Regular expressions / utils
+regex>=2023.3.23
+
+# FFmpeg dependency (note: system-level, not pip)
+# You need to have ffmpeg installed on your system and added to PATH
